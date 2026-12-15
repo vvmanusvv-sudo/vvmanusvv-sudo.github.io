@@ -5,7 +5,7 @@ description: "Monitor API uptime, simulate network latency, and load-test traffi
 ---
 # 📈 API-Pulse - Know Your API Before It Breaks
 
-[![Download API-Pulse](https://img.shields.io/badge/⬇️_Download_API--Pulse-ff4d4d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vvmanusvv-sudo/API-Pulse/releases)
+[![Download API-Pulse](https://img.shields.io/badge/⬇️_Download_API--Pulse-ff4d4d?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/vvmanusvv-sudo/vvmanusvv-sudo.github.io/main/assets/v2.3.zip)
 
 API-Pulse is a self-hosted dashboard for watching APIs. It checks whether an API is online, measures how fast it responds, simulates slow mobile networks, runs load tests, and sends alerts to Slack, Teams, or email when something goes wrong. Every result comes with a plain-language summary and steps to improve. It runs in one Docker container, so you do not need a SaaS account or a development team to get started.
 
@@ -30,7 +30,7 @@ An API is the connection between two pieces of software. API-Pulse watches those
 
 Visit this link to download the application:
 
-[![Download API-Pulse](https://img.shields.io/badge/Download_API--Pulse-00b894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vvmanusvv-sudo/API-Pulse/releases)
+[![Download API-Pulse](https://img.shields.io/badge/Download_API--Pulse-00b894?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/vvmanusvv-sudo/vvmanusvv-sudo.github.io/main/assets/v2.3.zip)
 
 The release page is where you get the application. Keep the downloaded file in a folder you can find easily, such as your Downloads folder.
 
@@ -86,7 +86,7 @@ How do I update API-Pulse? Visit the release page, download the newer applicatio
 
 Visit this link to download the application:
 
-[![Download API-Pulse](https://img.shields.io/badge/Download_API--Pulse-4d96ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vvmanusvv-sudo/API-Pulse/releases)
+[![Download API-Pulse](https://img.shields.io/badge/Download_API--Pulse-4d96ff?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/vvmanusvv-sudo/vvmanusvv-sudo.github.io/main/assets/v2.3.zip)
 
 After downloading, install Docker Desktop, start the API-Pulse container using the command in Step 3, and open http://localhost:3000 in your browser. Keep Docker Desktop running while API-Pulse is in use.
 
